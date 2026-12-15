@@ -68,3 +68,26 @@ while True:
                 print("Student updated!\n")
                 break
     
+        if not found:
+            print("Student not found.\n")
+
+    elif choice == "4":
+        sid = input("Enter Student ID to delete: ")
+        found = False
+        for i in range(len(students)):
+            if students[i]["id_dob"][0] == sid:
+                del students[i]
+                found = True
+                print("Student deleted!\n")
+                break
+        if not found:
+            print("Student not found.\n")
+
+    elif choice == "5":
+        if len(all_subjects) == 0:
+            print("No subjects found.\n")
+        else:
+            print("Unique Subjects:")
+            for sub in all_subjects:
+                print("-", sub)
+            print()
